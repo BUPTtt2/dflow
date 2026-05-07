@@ -1,0 +1,31 @@
+{
+  "name": "dev-flow-skills",
+  "version": "1.0.0",
+  "description": "基于7步法的开发流程技能系统 - 在Trae/Claude Code中规范开发流程",
+  "main": "src/index.js",
+  "bin": {
+    "dev-flow": "./cli.js"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node cli.js",
+    "cli": "node cli.js"
+  },
+  "keywords": [
+    "development",
+    "workflow",
+    "skills",
+    "trae",
+    "claude-code",
+    "7-step"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/dev-flow-skills"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

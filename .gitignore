@@ -1,0 +1,13 @@
+node_modules/
+.trae/skills/
+docs/
+*.md
+!README.md
+!LICENSE
+.DS_Store
+.env
+*.log
+.vscode/
+.idea/
+dist/
+build/
